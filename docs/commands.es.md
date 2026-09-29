@@ -56,7 +56,7 @@ Cada paquete declarado se verifica contra la fuente en la que fue declarado. Con
 
 ```sh
 chefe run build
-chefe run qmd query "topic" -c zettel
+chefe run prettier --check .
 chefe shell                # activated shell in the default env
 chefe shell serving
 ```

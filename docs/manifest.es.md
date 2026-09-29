@@ -50,7 +50,6 @@ bookokrat = "*"
 
 [nodejs.dev.deps]
 prettier = ">=3"
-"@tobilu/qmd" = "*"
 ```
 
 !!! tip "Los runtimes se garantizan automáticamente"

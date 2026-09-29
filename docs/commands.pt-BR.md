@@ -56,7 +56,7 @@ Cada pacote declarado é verificado na fonte em que foi declarado. O conda é ve
 
 ```sh
 chefe run build
-chefe run qmd query "topic" -c zettel
+chefe run prettier --check .
 chefe shell                # activated shell in the default env
 chefe shell serving
 ```

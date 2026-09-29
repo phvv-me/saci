@@ -50,7 +50,6 @@ bookokrat = "*"
 
 [nodejs.dev.deps]
 prettier = ">=3"
-"@tobilu/qmd" = "*"
 ```
 
 !!! tip "ランタイムは自動的に保証されます"

@@ -85,7 +85,7 @@ def test_init_scaffolds_then_is_idempotent(tmp_path: Path, faker_instance: Faker
             manager = "pnpm"
 
             [nodejs.dev.deps]
-            qmd = "*"
+            prettier = "*"
             """,
             "out",
             "pnpm",
@@ -260,7 +260,7 @@ def test_install_drives_every_backend(
         rust = "*"
 
         [nodejs.dev.deps]
-        qmd = "*"
+        prettier = "*"
 
         [rust.deps]
         rg = "*"

@@ -99,11 +99,11 @@ def test_run_and_shell_expose_npm_bins(
         nodejs = "*"
 
         [nodejs.dev.deps]
-        "@tobilu/qmd" = ">=0.1"
+        prettier = ">=3"
         """
     )
     manager.environment.sync()
-    binary = executable(manager.execution.runtime.node("default").binary_dir(), "qmd")
+    binary = executable(manager.execution.runtime.node("default").binary_dir(), "prettier")
     seen: list[tuple[str, bool]] = []
 
     def note(verb: str) -> None:
@@ -111,7 +111,7 @@ def test_run_and_shell_expose_npm_bins(
 
     monkeypatch.setattr(Pixi, "launch", lambda self, verb, *a, **k: note(verb) or 0)
     monkeypatch.setattr(Pixi, "enter", lambda self, *a, **k: note("shell") or 0)
-    manager.execution.run("qmd", "--version")
+    manager.execution.run("prettier", "--version")
     manager.execution.shell()
     assert seen == [("run", True), ("shell", True)]
 

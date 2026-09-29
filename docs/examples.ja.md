@@ -42,7 +42,6 @@ torch    = { version = ">=2.11", index = "pytorch" }   # pinned to the named ind
 # … the rest of the Python stack
 
 [nodejs.dev.deps]
-"@tobilu/qmd" = ">=0.1"
 prettier      = ">=3"
 
 [rust.deps]

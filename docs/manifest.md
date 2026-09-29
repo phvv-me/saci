@@ -64,7 +64,6 @@ cxx-compiler = "*"
 manager = "pnpm"
 
 [nodejs.dev.deps]
-"@tobilu/qmd" = "*"
 prettier = ">=3"
 
 [rust.deps]
@@ -140,7 +139,7 @@ runtime deps. This is lighter than a full `[envs.dev]`, which is a separate envi
 own solve.
 
 Command-line tools declared in `[nodejs.dev.deps]` are available through `chefe run` and `chefe shell`.
-For example, declaring `@tobilu/qmd` here lets `chefe run qmd ...` find the executable linked
+For example, declaring `prettier` here lets `chefe run prettier ...` find the executable linked
 under `.chefe/node_modules/.bin`. Do not add a task that only repeats that binary path.
 
 ## System requirements
